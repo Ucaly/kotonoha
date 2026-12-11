@@ -121,7 +121,7 @@ html.dark {
 .post-card__hero-img {
   width: 100%;
   aspect-ratio: 16/9;
-  object-fit: cover;
+  object-fit: contain;
   background: color-mix(in oklab, var(--accent-blue) 15%, var(--paper));
 }
 
